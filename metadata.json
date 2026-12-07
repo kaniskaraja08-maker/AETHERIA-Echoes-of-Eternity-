@@ -1,0 +1,8 @@
+{
+  "name": "Remix Aetheria: Echoes of Eternity",
+  "description": "An original 3D anime fantasy open-world action RPG with 8 elemental heroes, 6 seamless kingdoms, boss battles, and real-time online cooperative multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
